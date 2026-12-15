@@ -8,3 +8,4 @@ const line = "Sorry I'm late — I knocked over a houseplant at 8:04, apologised
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { encoding: "utf8", mode: 0o644 });
 // One quiet plant, one very patient culprit.
+// A tidy workbench makes the next repair feel half finished already.
